@@ -35,6 +35,10 @@ EDA involved exploring the sales data to answer key questions, such as:
 - What are the top marketing sources? 
 
 ### Data Analysis
+
+![product_groupings](product_groupings.png)
+
+
 Include some interesting code?features worked with
 
 ```sql
@@ -48,6 +52,7 @@ FROM orders
 group by Product
 order by total_revenue desc;
 ```
+
 
 #### Results/Findings:
 
